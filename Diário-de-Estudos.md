@@ -8,3 +8,5 @@
 `layer.wrap = true;`
 
 Também foi necessário trabalhar com os recursos de "câmera" da biblioteca Phaser, ex: `game.camera.x += 5;`
+
+Uma observação é que ao executar "diretamente" o exemplo de tilemap no Chrome irá dar um erro de "Cross Origin" ao carregar o JSON do tilemap. Isso pode ser resolvido abrindo ou arquivo no MS Edge ou melhor ainda acessando o arquivo por meio de um servidor web local, pode ser o Apache ou um mais simples o pacote http-server do npm: https://www.npmjs.com/package/http-server
